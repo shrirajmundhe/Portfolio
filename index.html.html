@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shriraj Mundhe | Portfolio</title>
+<style>
+:root{--bg:#f7f8fa;--surface:#fff;--text:#1b2330;--muted:#5b6678;--accent:#2563eb;--border:#e3e7ee;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f141c;--surface:#171e29;--text:#e8ecf3;--muted:#9aa5b8;--accent:#6ea0ff;--border:#273041;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f141c;--surface:#171e29;--text:#e8ecf3;--muted:#9aa5b8;--accent:#6ea0ff;--border:#273041;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--surface);border-bottom:1px solid var(--border);z-index:20}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+nav{max-width:960px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:16px;flex-wrap:wrap}
+nav b{font-size:1.1rem}
+nav ul{list-style:none;display:flex;gap:16px;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--accent)}
+main{max-width:960px;margin:auto;padding:0 20px}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 8px;line-height:1.15}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:620px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;margin:8px 8px 0 0;font-weight:600}
+.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+section{padding:36px 0;border-top:1px solid var(--border)}
+h2{margin:0 0 16px;font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p,.card li{color:var(--muted);margin:4px 0;font-size:.95rem}
+.card ul{padding-left:18px;margin:6px 0 0}
+.tag{display:inline-block;background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:2px 10px;font-size:.8rem;margin:6px 6px 0 0;color:var(--text)}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px 12px;font-size:.92rem}
+.meta{color:var(--accent);font-size:.85rem;font-weight:600}
+footer{text-align:center;color:var(--muted);padding:28px 20px;border-top:1px solid var(--border);font-size:.85rem}
+</style>
+</head>
+<body>
+<header><nav>
+<b>Shriraj Mundhe</b>
+<ul>
+<li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+</nav></header>
+
+<main>
+<div class="hero">
+<h1>Hi, I’m Shriraj Mundhe.</h1>
+<p>Second-year B.Tech student who enjoys building practical software, from data structures in C++ to full-stack web apps.</p>
+<a class="btn" href="#projects">View Projects</a><a class="btn alt" href="#contact">Get in Touch</a>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I’m an engineering student from Pune, India, curious about how software solves real problems. I like turning ideas into working applications, whether that’s a desktop GUI, a web platform, or a set of well-tested algorithms. I’m currently strengthening my fundamentals in data structures, Java and web development, and I’m looking for internships where I can learn from real projects.</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="grid">
+<div class="card"><span class="meta">Present</span><h3>B.Tech, Second Year (SY)</h3><p>Zeal College of Engineering and Research, Narhe, Pune</p><p>Key subjects: Data Structures &amp; Algorithms, Java Programming, Digital Literacy and Applications</p></div>
+<div class="card"><span class="meta">2025</span><h3>Higher Secondary (12th)</h3><p>Lonar &middot; 83%</p></div>
+<div class="card"><span class="meta">2023</span><h3>Secondary (10th)</h3><p>Lonar &middot; 93%</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<span>C++</span><span>Java</span><span>Python</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Java Swing</span><span>Data Structures &amp; Algorithms</span><span>Git &amp; GitHub</span><span>MS Office</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects / Internships</h2>
+<div class="grid">
+<div class="card"><h3>FoodBridge</h3><p>Food-surplus redistribution platform that connects donors with people and organisations in need. Built from a formal Software Requirements Specification (SRS).</p><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span></div>
+<div class="card"><h3>Hospital Patient Registration</h3><p>Desktop GUI application for registering and managing patient records, with forms, input validation and event handling.</p><span class="tag">Java</span><span class="tag">Swing</span></div>
+<div class="card"><h3>Data Structures Practical Journal</h3><p>Ten practicals implementing arrays, searching, sorting, linked lists, stacks, queues and binary search trees.</p><span class="tag">C++</span><span class="tag">DSA</span></div>
+<div class="card"><h3>Data Analytics Internship</h3><p>Completed a data analytics internship through Coursera, working with data cleaning, analysis and visualisation to draw useful insights.</p><span class="tag">Data Analytics</span><span class="tag">Coursera</span></div>
+</div>
+</section>
+
+<section id="achievements">
+<h2>Certifications / Achievements</h2>
+<div class="grid">
+<div class="card"><h3>NPTEL Certification</h3><p>Completed an NPTEL online course, building strong technical fundamentals through IIT and IISc faculty-led lectures and assessments.</p></div>
+<div class="card"><h3>Data Analytics Certificate</h3><p>Coursera &middot; Certificate earned on completing the data analytics internship course.</p></div>
+<div class="card"><h3>Runner-up, Smart India Hackathon</h3><p>Secured the runner-up position in Smart India Hackathon, a national-level problem-solving competition.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Information</h2>
+<div class="card">
+<p><strong>Email:</strong> <a href="mailto:shrirajmundhe@gmail.com" style="color:var(--accent)">shrirajmundhe@gmail.com</a></p>
+<p><strong>Phone:</strong> +91 75175 55155</p>
+<p><strong>Location:</strong> Pune, Maharashtra, India</p>
+<p><strong>GitHub:</strong> <a href="https://github.com/shrirajmundhe" style="color:var(--accent)">github.com/shrirajmundhe</a> &nbsp;|&nbsp; <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shriraj-mundhe-25b4ba385" style="color:var(--accent)">linkedin.com/in/shriraj-mundhe</a></p>
+</div>
+</section>
+</main>
+
+<footer>&copy; 2026 Shriraj Mundhe. Built with HTML &amp; CSS for Digital Literacy and Applications, Activity-6.</footer>
+</body>
+</html>
